@@ -445,7 +445,3 @@ Read `AGENTS.md` and the relevant directory rules before changing the project.
 - Never edit generated backend clients or commit secrets.
 - Verify private access and shared-workspace behavior when changing related data paths.
 - Update this README when product behavior or setup requirements change.
-
-## License
-
-No standalone license file is currently included. Do not assume the repository grants open-source redistribution rights; confirm licensing with the project owners before redistributing the code.
